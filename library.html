@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MindCare Resource Library: Access mental health resources on anxiety, depression, stress, and self-care.">
+    <title>MindCare | Resource Library</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;600&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="library">
+    <header>
+        <nav class="main-nav">
+            <div class="logo">MIND<span>CARE</span></div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="guide.html">Guide</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="library.html">Resource</a></li>
+                <li><a href="tools.html">Wellness</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            
+            <button class="login-btn">Sign In</button>
+            <button id="dark-mode-toggle" aria-label="Toggle dark mode">🌙</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-section">
+            <h2>Resource Library</h2>
+            <p>Search and explore mental health resources.</p>
+            <p class="disclaimer"><em>These are general suggestions. Consult a professional for personalized advice.</em></p>
+            
+            <div class="library-tabs">
+                <button id="tab-resources" class="btn active">External Resources</button>
+                <button id="tab-wiki" class="btn outline">Mental Health Wiki</button>
+            </div>
+
+            <input type="text" id="search-resources" placeholder="Search resources..." aria-label="Search resources">
+            
+            <label for="resource-topic" class="resource-controls">Filter by:</label>
+            <select id="resource-topic" class="resource-controls" aria-label="Filter by topic or type">
+                <option value="">All Resources</option>
+                <optgroup label="By Topic">
+                    <option value="anxiety">Anxiety</option>
+                    <option value="depression">Depression</option>
+                    <option value="stress">Stress Management</option>
+                    <option value="self-care">Self-Care</option>
+                </optgroup>
+                <optgroup label="By Type">
+                    <option value="type-article">Articles</option>
+                    <option value="type-practice">Exercises</option>
+                    <option value="type-contact">Helplines</option>
+                    <option value="type-tool">Tools</option>
+                </optgroup>
+            </select>
+            <button id="get-resources-btn" class="resource-controls">Get Resources</button>
+            
+            <div id="resources-container">
+                <div id="resources-list"></div>
+            </div>
+            
+            <div id="wiki-container" style="display:none;">
+                <div id="wiki-list" class="wiki-grid"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 MindCare. <a href="#" onclick="showModal('Privacy Policy', 'We respect your privacy. Data is stored locally and can be exported/deleted.')">Privacy Policy</a> | <a href="#" onclick="showModal('Contact', 'For support, email support@mindcare.com')">Contact</a></p>
+    </footer>
+
+    <div id="modal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title"></h2>
+            <p id="modal-text"></p>
+        </div>
+    </div>
+
+    <script src="home.js"></script>
+    <script src="library.js"></script>
+</body>
+</html>

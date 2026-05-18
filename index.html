@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MindCare: Your mental health simplified. Track moods, access resources, and join a supportive community.">
+    <meta name="keywords" content="mental health, mood tracker, wellness, resources, community">
+    <title>MindCare | Home</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;600&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="home">
+    <header>
+        <nav class="main-nav">
+            <div class="logo">MIND<span>CARE</span></div>
+            <ul>
+                <li><a href="#" data-section="home" class="active-tab">Home</a></li>
+                <li><a href="#" data-section="guide">Guide</a></li>
+                <li><a href="#" data-section="dashboard">Dashboard</a></li>
+                <li><a href="#" data-section="resource">Resource</a></li>
+                <li><a href="#" data-section="wellness">Wellness</a></li>
+                <li><a href="#" data-section="community">Community</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            
+            <button class="login-btn">Sign In</button>
+            <button id="dark-mode-toggle" aria-label="Toggle dark mode">🌙</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HOME SECTION -->
+        <section id="home-section" class="section-content active-section">
+            <div class="hero-section">
+            <div class="hero-content">
+                <h1>
+                    <span class="hero-main">Your Mental Health,</span>
+                    <span class="hero-em">Simplified & Supported</span>
+                </h1>
+                <p class="hero-sub">Track moods, access curated resources, and practice quick tools to feel better today.</p>
+
+                <div class="hero-btns">
+                    <button class="primary-btn" onclick="switchTab('dashboard')">Get Started</button>
+                    <button class="secondary-btn" onclick="switchTab('resource')">Explore Library</button>
+                </div>
+                <p class="disclaimer" style="margin-top: 30px; max-width: 550px;"><em>MindCare is not a crisis response service. If you are in immediate danger or experiencing a medical emergency, please call your local emergency services.</em></p>
+            </div>
+            </div>
+
+            <div class="features-section page-section">
+            <h3>Quick Access</h3>
+            <p class="disclaimer" style="margin-bottom:12px"><em>Jump straight to tools that help: mood tracking, guided exercises, and trusted resources.</em></p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h4>Dashboard</h4>
+                    <p>Log moods, view trends, and track progress.</p>
+                    <button class="btn" onclick="switchTab('dashboard')">Open Dashboard</button>
+                </div>
+                <div class="feature-card">
+                    <h4>Resource Library</h4>
+                    <p>Curated guides and links for common concerns.</p>
+                    <button class="btn" onclick="switchTab('resource')">Browse Library</button>
+                </div>
+                <div class="feature-card">
+                    <h4>Wellness Tools</h4>
+                    <p>Breathing exercises, audio library, and quick quizzes.</p>
+                    <button class="btn" onclick="switchTab('wellness')">Open Tools</button>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- GUIDE SECTION -->
+        <section id="guide-section" class="section-content">
+            <div class="page-section">
+                <h2>The Pillars of Mental Wellness</h2>
+                <p>Mental health isn't just about managing problems—it's about building a foundation for a resilient life.</p>
+                
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <h3>😴 Quality Sleep</h3>
+                        <p>Sleep is when your brain processes emotions and repairs itself. Aim for 7-9 hours. Create a "wind-down" routine without screens 1 hour before bed.</p>
+                    </div>
+
+                    <div class="tool-card">
+                        <h3>🏃 Physical Movement</h3>
+                        <p>Exercise releases endorphins and dopamine. You don't need a gym—just a 20-minute walk outside can significantly lower stress hormones.</p>
+                    </div>
+
+                    <div class="tool-card">
+                        <h3>🥗 Balanced Nutrition</h3>
+                        <p>Your gut produces 95% of your serotonin. Eating whole foods, staying hydrated, and limiting sugar can stabilize your mood and energy levels.</p>
+                    </div>
+
+                    <div class="tool-card">
+                        <h3>🧘 Mindfulness</h3>
+                        <p>Anxiety lives in the future; depression often lives in the past. Mindfulness brings you to the <em>present</em>. Try the breathing tools in the Wellness tab.</p>
+                    </div>
+
+                    <div class="tool-card">
+                        <h3>🤝 Social Connection</h3>
+                        <p>Humans are wired for connection. Loneliness triggers stress responses. Reach out to a friend, join a community, or just share a smile today.</p>
+                    </div>
+
+                    <div class="tool-card">
+                        <h3>🧠 Professional Help</h3>
+                        <p>Seeking therapy is a sign of strength, not weakness. If you feel overwhelmed, a professional can provide tools tailored specifically to you.</p>
+                    </div>
+                </div>
+
+                <div style="margin-top: 40px; padding: 20px; background: #F0FFF4; border-radius: 12px; border: 1px solid #C6F6D5;">
+                    <h3 style="color: #2F855A; margin-top: 0;">💡 Quick Tip</h3>
+                    <p style="margin-bottom: 0;">Start small. Pick <strong>one</strong> pillar to improve this week. Maybe it's drinking more water or going to bed 30 minutes earlier. Small steps lead to big changes.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- DASHBOARD SECTION -->
+        <section id="dashboard-section" class="section-content">
+            <div class="page-section">
+                <div class="dashboard-grid dashboard-top">
+                    <div class="card emergency-card">
+                        <h4>🚨 Need Immediate Help?</h4>
+                        <p>If you're in danger or having suicidal thoughts, call your local emergency number.</p>
+                        <div class="card-actions">
+                            <button id="crisis-button" class="btn danger">Contact Crisis Support</button>
+                            <button id="resources-button" class="btn outline danger">Emergency Resources</button>
+                        </div>
+                    </div>
+                    <div class="card actions-card">
+                        <h4>Quick Actions</h4>
+                        <div class="card-actions wrap">
+                            <button id="export-data-btn" class="btn">Export Data</button>
+                            <button id="clear-history-btn" class="btn danger">Clear History</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="card stat">
+                        <h5>Overall Wellness</h5>
+                        <div id="wellness-score" class="stat-value">0/100</div>
+                        <div class="stat-sub">Based on recent mood logs</div>
+                    </div>
+                    <div class="card stat">
+                        <h5>Current Streak</h5>
+                        <div id="streak-count" class="stat-value">0 days</div>
+                        <div class="stat-sub">Consecutive logging days</div>
+                    </div>
+                    <div class="card stat">
+                        <h5>Total Entries</h5>
+                        <div id="total-entries" class="stat-value">0</div>
+                        <div class="stat-sub">Mood + Journal</div>
+                    </div>
+                    <div class="card stat">
+                        <h5>Most Common Mood</h5>
+                        <div id="common-mood" class="stat-value">-</div>
+                        <div id="common-mood-count" class="stat-sub">No data yet</div>
+                    </div>
+                </div>
+
+                <div class="dashboard-grid main-grid">
+                    <div class="left-column">
+                        <div class="card">
+                            <h3>Daily Mood Tracker</h3>
+                            <div class="form-row">
+                                <label for="mood-select" class="sr-only">Select your mood</label>
+                                <select id="mood-select">
+                                    <option value="">Select mood</option>
+                                    <option value="Happy">Happy 😊</option>
+                                    <option value="Calm">Calm 😌</option>
+                                    <option value="Anxious">Anxious 😰</option>
+                                    <option value="Stressed">Stressed 😟</option>
+                                    <option value="Sad">Sad 😢</option>
+                                </select>
+                                <button id="log-mood-btn" class="btn">Log Mood</button>
+                            </div>
+                            <div id="mood-history" class="mini-list"></div>
+                        </div>
+                        <div class="card">
+                            <h3>Mood History Chart</h3>
+                            <canvas id="mood-chart" width="400" height="200" aria-label="Mood history chart"></canvas>
+                        </div>
+                    </div>
+                    <div class="right-column">
+                        <div class="card">
+                            <h3>Daily Journal</h3>
+                            <textarea id="journal-entry" placeholder="Write your thoughts here..."></textarea>
+                            <div class="form-row">
+                                <button id="save-journal-btn" class="btn">Save Journal Entry</button>
+                            </div>
+                            <div id="journal-history" class="mini-list"></div>
+                        </div>
+                        <div class="card">
+                            <h3>Weekly Mood Trends</h3>
+                            <div class="chart-controls">
+                                <button id="chart-weekly" class="btn active">Weekly</button>
+                                <button id="chart-monthly" class="btn">Monthly</button>
+                            </div>
+                            <canvas id="mood-trend-chart" width="800" height="300" style="max-width:100%;"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-grid">
+                    <div class="card wide">
+                        <h3>Wellness Goals</h3>
+                        <div class="goal-row">
+                            <label>Your Streak Goal:</label>
+                            <input type="number" id="streak-goal" min="1" max="365" value="30">
+                            <button id="set-goal-btn" class="btn">Set Goal</button>
+                        </div>
+                        <div id="goal-progress" style="margin-top:16px;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESOURCE SECTION -->
+        <section id="resource-section" class="section-content">
+            <div class="page-section">
+                <h2>Resource Library</h2>
+                <p>Search and explore mental health resources.</p>
+                <p class="disclaimer"><em>These are general suggestions. Consult a professional for personalized advice.</em></p>
+                
+                <div class="library-tabs">
+                    <button id="tab-resources" class="btn active">External Resources</button>
+                    <button id="tab-wiki" class="btn outline">Mental Health Wiki</button>
+                </div>
+
+                <input type="text" id="search-resources" placeholder="Search resources..." aria-label="Search resources">
+                
+                <label for="resource-topic" class="resource-controls">Filter by:</label>
+                <select id="resource-topic" class="resource-controls" aria-label="Filter by topic or type">
+                    <option value="">All Resources</option>
+                    <optgroup label="By Topic">
+                        <option value="anxiety">Anxiety</option>
+                        <option value="depression">Depression</option>
+                        <option value="stress">Stress Management</option>
+                        <option value="self-care">Self-Care</option>
+                    </optgroup>
+                    <optgroup label="By Type">
+                        <option value="type-article">Articles</option>
+                        <option value="type-practice">Exercises</option>
+                        <option value="type-contact">Helplines</option>
+                        <option value="type-tool">Tools</option>
+                    </optgroup>
+                </select>
+                <button id="get-resources-btn" class="resource-controls">Get Resources</button>
+                
+                <div id="resources-container">
+                    <div id="resources-list"></div>
+                </div>
+                
+                <div id="wiki-container" style="display:none;">
+                    <div id="wiki-list" class="wiki-grid"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WELLNESS SECTION -->
+        <section id="wellness-section" class="section-content">
+            <div class="page-section">
+                <h2>Wellness Tools</h2>
+                <p>Interactive tools for mental wellness.</p>
+                <p class="disclaimer"><em>These tools are for self-reflection. Not medical advice.</em></p>
+                
+                <div class="tools-grid">
+                    <!-- Tool 1: Affirmations -->
+                    <div class="tool-card">
+                        <h3>✨ Daily Affirmation</h3>
+                        <p>A positive thought to center your mind.</p>
+                        <div id="affirmation-display">"Loading..."</div>
+                        <button id="new-affirmation-btn" class="btn outline">New Affirmation</button>
+                    </div>
+
+                    <!-- Tool 2: Grounding -->
+                    <div class="tool-card">
+                        <h3>⚓ 5-4-3-2-1 Grounding</h3>
+                        <p>An interactive technique to calm anxiety quickly.</p>
+                        <button id="start-grounding-btn" class="btn">Start Exercise</button>
+                        <div id="grounding-content" style="margin-top:15px;"></div>
+                    </div>
+
+                    <!-- Tool 3: Breathing -->
+                    <div class="tool-card">
+                        <h3>🌬️ Breathing Exercise</h3>
+                        <p>Guided 4-7-8 breathing for relaxation.</p>
+                        <button id="start-breathing-btn" class="btn">Start Breathing</button>
+                        <div id="breathing-content" style="margin-top:15px;"></div>
+                    </div>
+
+                    <!-- Tool 4: Quiz -->
+                    <div class="tool-card">
+                        <h3>📝 Wellness Quiz</h3>
+                        <p>Check in with yourself and get personalized suggestions.</p>
+                        <button id="start-quiz-btn" class="btn">Start Quiz</button>
+                        <div id="quiz-content" style="margin-top:15px;"></div>
+                    </div>
+
+                    <!-- Tool 5: CBT Thought Challenger -->
+                    <div class="tool-card wide">
+                        <h3>🧠 CBT Thought Challenger</h3>
+                        <p>Identify negative thoughts and reframe them into healthier ones.</p>
+                        <button id="start-cbt-btn" class="btn">Start Session</button>
+                        <div id="cbt-content" style="margin-top:15px;"></div>
+                    </div>
+
+                    <!-- Tool 5: Audio -->
+                    <div class="tool-card wide">
+                        <h3>🎵 Audio Library</h3>
+                        <p>Calming sounds for focus or sleep.</p>
+                        <div id="audio-library">
+                            <div id="audio-list"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COMMUNITY SECTION -->
+        <section id="community-section" class="section-content">
+            <div class="page-section">
+                <h2>Community</h2>
+                <p>You are not alone. Connect with shared experiences.</p>
+
+                <div style="display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 20px;">
+                    <div style="display: flex; gap: 10px;">
+                        <button id="view-stories-btn" class="btn outline">Read Stories</button>
+                        <button id="hide-stories-btn" class="btn outline" style="display:none;">Hide Stories</button>
+                        <button id="share-story-btn" class="btn">Share Your Story</button>
+                    </div>
+                </div>
+                <p class="disclaimer"><em>Anonymous stories from our community.</em></p>
+                <div id="stories-grid" class="story-grid"></div>
+
+                <h3>External Communities</h3>
+                <div class="external-grid">
+                    <div class="external-card">
+                        <h3>📢 Reddit Community</h3>
+                        <p>Join <strong>r/mentalhealth</strong> to discuss, vent, and support others in a moderated environment.</p>
+                        <a href="https://www.reddit.com/r/mentalhealth/" target="_blank" class="btn outline">Visit r/mentalhealth</a>
+                    </div>
+                    <div class="external-card">
+                        <h3>🏛️ MentalHealth.gov</h3>
+                        <p>Official government resources for mental health support and treatment locators.</p>
+                        <a href="https://www.mentalhealth.gov/" target="_blank" class="btn outline">Visit Site</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 MindCare. <a href="#" onclick="showModal('Privacy Policy', 'We respect your privacy. Data is stored locally and can be exported/deleted.')">Privacy Policy</a> | <a href="#" onclick="showModal('Contact', 'For support, email support@mindcare.com')">Contact</a></p>
+    </footer>
+
+    <div id="modal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title"></h2>
+            <p id="modal-text"></p>
+            <div id="modal-actions" style="display:none; margin-top:20px; text-align:center;">
+                <button id="modal-confirm-btn" class="btn danger">Confirm</button>
+                <button id="modal-cancel-btn" class="btn">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Story Submission Modal -->
+    <div id="story-modal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <span id="close-story-modal" class="close">&times;</span>
+            <h2>Share Your Story</h2>
+            <p style="margin-bottom: 20px; color: #666;">Share your experience to inspire others. Please keep it supportive.</p>
+            
+            <label style="display:block; margin-top:10px; font-weight:600;">Title</label>
+            <input type="text" id="story-title" class="auth-input" placeholder="Give your story a title">
+            
+            <label style="display:block; margin-top:10px; font-weight:600;">Topic</label>
+            <select id="story-tag" class="auth-input">
+                <option value="Anxiety">Anxiety</option>
+                <option value="Depression">Depression</option>
+                <option value="Stress">Stress</option>
+                <option value="Hope">Hope & Recovery</option>
+                <option value="Advice">Advice</option>
+            </select>
+            
+            <label style="display:block; margin-top:10px; font-weight:600;">Your Story</label>
+            <textarea id="story-text" class="auth-input" style="min-height: 100px; resize: vertical;" placeholder="Write here..."></textarea>
+            
+            <div style="margin: 15px 0;">
+                <input type="checkbox" id="story-anon" checked> <label for="story-anon">Post Anonymously</label>
+            </div>
+            
+            <button id="submit-story-btn" class="btn" style="width:100%;">Post Story</button>
+        </div>
+    </div>
+
+    <script src="home.js"></script>
+    <script src="dashboard.js"></script>
+    <script src="library.js"></script>
+    <script src="tools.js"></script>
+    <script src="community.js"></script>
+</body>
+</html>

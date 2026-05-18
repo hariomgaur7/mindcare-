@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MindCare About Page: Learn about our mission, audience, and contact info.">
+    <title>MindCare | About</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;600&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .about-container {
+            text-align: left;
+            max-width: 800px;
+            margin: 0 auto;
+            padding-top: 20px;
+        }
+        .about-section {
+            margin-bottom: 35px;
+        }
+        .about-section h3 {
+            color: var(--primary-blue);
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--soft-teal);
+            padding-bottom: 5px;
+            display: inline-block;
+            font-size: 1.5rem;
+        }
+        .dark-mode .about-section h3 {
+            color: var(--soft-teal);
+        }
+        .about-section p {
+            text-align: left;
+            margin: 0;
+        }
+        .contact-info {
+            background: var(--bg-light);
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid rgba(0,0,0,0.05);
+            margin-top: 15px;
+        }
+        .dark-mode .contact-info {
+            background: #2D3748;
+            border-color: rgba(255,255,255,0.05);
+        }
+        .contact-info p {
+            margin: 10px 0;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+        .dark-mode .contact-info p {
+            color: var(--text-light);
+        }
+    </style>
+</head>
+<body class="about">
+    <header>
+        <nav class="main-nav">
+            <div class="logo">MIND<span>CARE</span></div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="guide.html">Guide</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="library.html">Resource</a></li>
+                <li><a href="tools.html">Wellness</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="about.html" class="active-tab">About</a></li>
+            </ul>
+            
+            <button class="login-btn">Sign In</button>
+            <button id="dark-mode-toggle" aria-label="Toggle dark mode">🌙</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-section">
+            <h2>About MindCare</h2>
+            <p style="text-align: center;">Discover our purpose and how to get in touch with us.</p>
+
+            <div class="about-container">
+                <div class="about-section">
+                    <h3>Our Mission & Purpose</h3>
+                    <p>MindCare was created with a clear and simple mission: to make mental health and wellness accessible, manageable, and supportive for everyone. We believe that taking care of your mind should be as routine as taking care of your body. Our purpose is to provide a safe, digital space where individuals can track their emotions, practice grounding techniques, and find the resources they need to navigate everyday stressors.</p>
+                </div>
+
+                <div class="about-section">
+                    <h3>Target Audience</h3>
+                    <p>This platform is designed for anyone looking to take a proactive approach to their mental well-being. Whether you are dealing with daily stress, mild anxiety, or simply want to build better mindfulness habits, MindCare offers the tools to help. It is especially suited for students, working professionals, and anyone seeking quick, accessible self-care exercises from the comfort of their own home.</p>
+                </div>
+
+                <div class="about-section">
+                    <h3>Contact Information</h3>
+                    <p>If you have any questions, feedback, or need support with the platform, feel free to reach out to us directly:</p>
+                    <div class="contact-info">
+                        <p>📧 Email: <a href="mailto:hariomgaur@gmail.com">mindcare@gmail.com</a></p>
+                        <p>📞 Phone: <a href="tel:+918889079770">+91 88890 79770</a></p>
+                    </div>
+                    <p style="margin-top: 15px; font-size: 0.85rem; color: #666;"><em>Note: MindCare is not a crisis response service. If you are in immediate danger or experiencing a medical emergency, please call your local emergency services.</em></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 MindCare. <a href="#" onclick="showModal('Privacy Policy', 'We respect your privacy. Data is stored locally and can be exported/deleted.')">Privacy Policy</a> | <a href="about.html">Contact</a></p>
+    </footer>
+
+    <!-- Shared modal to keep the Privacy Policy footer link working -->
+    <div id="modal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title"></h2>
+            <p id="modal-text"></p>
+        </div>
+    </div>
+
+    <!-- We keep home.js so the global dark mode toggle and login modal still work correctly -->
+    <script src="home.js"></script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>MindCare | Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;600&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="dashboard">
+    <header>
+        <nav class="main-nav">
+            <div class="logo">MIND<span>CARE</span></div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="guide.html">Guide</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="library.html">Resource</a></li>
+                <li><a href="tools.html">Wellness</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            
+            <button class="login-btn">Sign In</button>
+            <button id="dark-mode-toggle" aria-label="Toggle dark mode">🌙</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-section">
+            <!-- Dynamic Greeting Container -->
+            <div id="dashboard-welcome" class="dashboard-welcome"></div>
+
+            <!-- Top emergency + actions row -->
+            <div class="dashboard-grid dashboard-top">
+                <div class="card emergency-card">
+                    <h4>🚨 Need Immediate Help?</h4>
+                    <p>If you're in danger or having suicidal thoughts, call your local emergency number.</p>
+                    <div class="card-actions">
+                        <button id="crisis-button" class="btn danger">Contact Crisis Support</button>
+                        <button id="resources-button" class="btn outline danger">Emergency Resources</button>
+                    </div>
+                </div>
+
+                <div class="card actions-card">
+                    <h4>Quick Actions</h4>
+                    <div class="card-actions wrap">
+                        <button id="export-data-btn" class="btn">Export Data</button>
+                        <button id="clear-history-btn" class="btn danger">Clear History</button>
+                        </div>
+                </div>
+            </div>
+
+            <!-- Stats grid -->
+            <div class="stats-grid">
+                <div class="card stat">
+                    <span class="stat-icon">❤️</span>
+                    <h5>Overall Wellness</h5>
+                    <div id="wellness-score" class="stat-value">0/100</div>
+                    <div class="stat-sub">Based on recent mood logs</div>
+                </div>
+
+                <div class="card stat">
+                    <span class="stat-icon">🔥</span>
+                    <h5>Current Streak</h5>
+                    <div id="streak-count" class="stat-value">0 days</div>
+                    <div class="stat-sub">Consecutive logging days</div>
+                </div>
+
+                <div class="card stat">
+                    <span class="stat-icon">📝</span>
+                    <h5>Total Entries</h5>
+                    <div id="total-entries" class="stat-value">0</div>
+                    <div class="stat-sub">Mood + Journal</div>
+                </div>
+
+                <div class="card stat">
+                    <span class="stat-icon">📊</span>
+                    <h5>Most Common Mood</h5>
+                    <div id="common-mood" class="stat-value">-</div>
+                    <div id="common-mood-count" class="stat-sub">No data yet</div>
+                </div>
+            </div>
+
+            <!-- Main content two-column: tracker + chart on left, journal on right -->
+            <div class="dashboard-grid main-grid">
+                <div class="left-column">
+                    <div class="card">
+                        <h3>Daily Mood Tracker</h3>
+                        <div class="form-row">
+                            <label for="mood-select" class="sr-only">Select your mood</label>
+                            <select id="mood-select">
+                                <option value="">Select mood</option>
+                                <option value="Happy">Happy 😊</option>
+                                <option value="Calm">Calm 😌</option>
+                                <option value="Anxious">Anxious 😰</option>
+                                <option value="Stressed">Stressed 😟</option>
+                                <option value="Sad">Sad 😢</option>
+                            </select>
+                            <button id="log-mood-btn" class="btn">Log Mood</button>
+                        </div>
+                        <div id="mood-history" class="mini-list"></div>
+                    </div>
+
+                    <div class="card">
+                        <h3>Mood History Chart</h3>
+                        <canvas id="mood-chart" width="400" height="200" aria-label="Mood history chart"></canvas>
+                    </div>
+                </div>
+
+                <div class="right-column">
+                    <div class="card">
+                        <h3>Daily Journal</h3>
+                        <textarea id="journal-entry" placeholder="Write your thoughts here..."></textarea>
+                        <div class="form-row">
+                            <button id="save-journal-btn" class="btn">Save Journal Entry</button>
+                            <button id="export-journal-snippet" class="btn outline">Export Snippet</button>
+                        </div>
+                        <div id="journal-history" class="mini-list"></div>
+                    </div>
+
+                    <div class="card">
+                        <h3>Weekly Mood Trends</h3>
+                        <div class="chart-controls">
+                            <button id="chart-weekly" class="btn active">Weekly</button>
+                            <button id="chart-monthly" class="btn">Monthly</button>
+                        </div>
+                        <canvas id="mood-trend-chart" width="800" height="300" style="max-width:100%;"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Goal / Progress card -->
+            <div class="dashboard-grid">
+                <div class="card wide">
+                    <h3>Wellness Goals</h3>
+                    <div class="goal-row">
+                        <label>Your Streak Goal:</label>
+                        <input type="number" id="streak-goal" min="1" max="365" value="30">
+                        <button id="set-goal-btn" class="btn">Set Goal</button>
+                    </div>
+                    <div id="goal-progress" style="margin-top:16px;"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 MindCare.</p>
+    </footer>
+
+    <div id="modal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title"></h2>
+            <p id="modal-text"></p>
+            <div id="modal-actions" style="display:none; margin-top:20px; text-align:center;">
+                <button id="modal-confirm-btn" class="btn danger">Confirm</button>
+                <button id="modal-cancel-btn" class="btn">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="home.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>

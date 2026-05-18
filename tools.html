@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MindCare Wellness Tools: Take a quiz, practice breathing exercises, and more.">
+    <title>MindCare | Wellness Tools</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;600&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="tools">
+    <header>
+        <nav class="main-nav">
+            <div class="logo">MIND<span>CARE</span></div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="guide.html">Guide</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="library.html">Resource</a></li>
+                <li><a href="tools.html">Wellness</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            
+            <button class="login-btn">Sign In</button>
+            <button id="dark-mode-toggle" aria-label="Toggle dark mode">🌙</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-section">
+            <h2>Wellness Tools</h2>
+            <p>Interactive tools for mental wellness.</p>
+            <p class="disclaimer"><em>These tools are for self-reflection. Not medical advice.</em></p>
+            
+            <div class="tools-grid">
+                <!-- Tool 1: Affirmations -->
+                <div class="tool-card">
+                    <h3>✨ Daily Affirmation</h3>
+                    <p>A positive thought to center your mind.</p>
+                    <div id="affirmation-display">"Loading..."</div>
+                    <button id="new-affirmation-btn" class="btn outline">New Affirmation</button>
+                </div>
+
+                <!-- Tool 2: Grounding -->
+                <div class="tool-card">
+                    <h3>⚓ 5-4-3-2-1 Grounding</h3>
+                    <p>An interactive technique to calm anxiety quickly.</p>
+                    <button id="start-grounding-btn" class="btn">Start Exercise</button>
+                    <div id="grounding-content" style="margin-top:15px;"></div>
+                </div>
+
+                <!-- Tool 3: Breathing -->
+                <div class="tool-card">
+                    <h3>🌬️ Breathing Exercise</h3>
+                    <p>Guided 4-7-8 breathing for relaxation.</p>
+                    <button id="start-breathing-btn" class="btn">Start Breathing</button>
+                    <div id="breathing-content" style="margin-top:15px;"></div>
+                </div>
+
+                <!-- Tool 4: Quiz -->
+                <div class="tool-card">
+                    <h3>📝 Wellness Quiz</h3>
+                    <p>Check in with yourself and get personalized suggestions.</p>
+                    <button id="start-quiz-btn" class="btn">Start Quiz</button>
+                    <div id="quiz-content" style="margin-top:15px;"></div>
+                </div>
+
+                <!-- Tool 5: CBT Thought Challenger -->
+                <div class="tool-card wide" style="grid-column: 1 / -1;">
+                    <h3>🧠 CBT Thought Challenger</h3>
+                    <p>Identify negative thoughts and reframe them into healthier ones.</p>
+                    <button id="start-cbt-btn" class="btn">Start Session</button>
+                    <div id="cbt-content" style="margin-top:15px;"></div>
+                </div>
+
+                <!-- Tool 5: Audio -->
+                <div class="tool-card wide">
+                    <h3>🎵 Audio Library</h3>
+                    <p>Calming sounds for focus or sleep.</p>
+                    <div id="audio-library">
+                        <div id="audio-list"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 MindCare. <a href="#" onclick="showModal('Privacy Policy', 'We respect your privacy. Data is stored locally and can be exported/deleted.')">Privacy Policy</a> | <a href="#" onclick="showModal('Contact', 'For support, email support@mindcare.com')">Contact</a></p>
+    </footer>
+
+    <div id="modal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title"></h2>
+            <p id="modal-text"></p>
+        </div>
+    </div>
+
+    <script src="home.js"></script>
+    <script src="tools.js"></script>
+</body>
+</html>

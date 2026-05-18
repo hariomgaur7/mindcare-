@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindCare | Wellness Guide</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;600&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="guide">
+    <header>
+        <nav class="main-nav">
+            <div class="logo">MIND<span>CARE</span></div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="guide.html" class="active-tab">Guide</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="library.html">Resource</a></li>
+                <li><a href="tools.html">Wellness</a></li>
+                <li><a href="community.html">Community</a></li>
+            </ul>
+            
+            <button class="login-btn">Sign In</button>
+            <button id="dark-mode-toggle" aria-label="Toggle dark mode">🌙</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-section">
+            <h2>The Pillars of Mental Wellness</h2>
+            <p>Mental health isn't just about managing problems—it's about building a foundation for a resilient life. Here are the core pillars to focus on.</p>
+            
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <h3>😴 Quality Sleep</h3>
+                    <p>Sleep is when your brain processes emotions and repairs itself. Aim for 7-9 hours. Create a "wind-down" routine without screens 1 hour before bed.</p>
+                </div>
+
+                <div class="tool-card">
+                    <h3>🏃 Physical Movement</h3>
+                    <p>Exercise releases endorphins and dopamine. You don't need a gym—just a 20-minute walk outside can significantly lower stress hormones.</p>
+                </div>
+
+                <div class="tool-card">
+                    <h3>🥗 Balanced Nutrition</h3>
+                    <p>Your gut produces 95% of your serotonin. Eating whole foods, staying hydrated, and limiting sugar can stabilize your mood and energy levels.</p>
+                </div>
+
+                <div class="tool-card">
+                    <h3>🧘 Mindfulness</h3>
+                    <p>Anxiety lives in the future; depression often lives in the past. Mindfulness brings you to the <em>present</em>. Try the breathing tools in the Wellness tab.</p>
+                </div>
+
+                <div class="tool-card">
+                    <h3>🤝 Social Connection</h3>
+                    <p>Humans are wired for connection. Loneliness triggers stress responses. Reach out to a friend, join a community, or just share a smile today.</p>
+                </div>
+
+                <div class="tool-card">
+                    <h3>🧠 Professional Help</h3>
+                    <p>Seeking therapy is a sign of strength, not weakness. If you feel overwhelmed, a professional can provide tools tailored specifically to you.</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 40px; padding: 20px; background: #F0FFF4; border-radius: 12px; border: 1px solid #C6F6D5;">
+                <h3 style="color: #2F855A; margin-top: 0;">💡 Quick Tip</h3>
+                <p style="margin-bottom: 0;">Start small. Pick <strong>one</strong> pillar to improve this week. Maybe it's drinking more water or going to bed 30 minutes earlier. Small steps lead to big changes.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 MindCare. <a href="#" onclick="showModal('Privacy Policy', 'We respect your privacy. Data is stored locally and can be exported/deleted.')">Privacy Policy</a> | <a href="#" onclick="showModal('Contact', 'For support, email support@mindcare.com')">Contact</a></p>
+    </footer>
+
+    <!-- Shared modal -->
+    <div id="modal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title"></h2>
+            <p id="modal-text"></p>
+            <div id="modal-actions" style="display:none; margin-top:20px; text-align:center;">
+                <button id="modal-confirm-btn" class="btn danger">Confirm</button>
+                <button id="modal-cancel-btn" class="btn">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="home.js"></script>
+</body>
+</html>

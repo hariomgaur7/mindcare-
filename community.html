@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindCare | Community</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;600&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="community">
+    <header>
+        <nav class="main-nav">
+            <div class="logo">MIND<span>CARE</span></div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="guide.html">Guide</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="library.html">Resource</a></li>
+                <li><a href="tools.html">Wellness</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            
+            <button class="login-btn">Sign In</button>
+            <button id="dark-mode-toggle" aria-label="Toggle dark mode">🌙</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-section">
+            <h2>Community</h2>
+            <p>You are not alone. Connect with shared experiences.</p>
+
+            <div style="display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 20px;">
+                <div style="display: flex; gap: 10px;">
+                    <button id="view-stories-btn" class="btn outline">Read Stories</button>
+                    <button id="hide-stories-btn" class="btn outline" style="display:none;">Hide Stories</button>
+                    <button id="share-story-btn" class="btn">Share Your Story</button>
+                </div>
+            </div>
+            <p class="disclaimer"><em>Anonymous stories from our community.</em></p>
+            <div id="stories-grid" class="story-grid"></div>
+
+            <h3>External Communities</h3>
+            <div class="external-grid">
+                <div class="external-card">
+                    <h3>📢 Reddit Community</h3>
+                    <p>Join <strong>r/mentalhealth</strong> to discuss, vent, and support others in a moderated environment.</p>
+                    <a href="https://www.reddit.com/r/mentalhealth/" target="_blank" class="btn outline">Visit r/mentalhealth</a>
+                </div>
+                <div class="external-card">
+                    <h3>🏛️ MentalHealth.gov</h3>
+                    <p>Official government resources for mental health support and treatment locators.</p>
+                    <a href="https://www.mentalhealth.gov/" target="_blank" class="btn outline">Visit Site</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 MindCare. <a href="#" onclick="showModal('Privacy Policy', 'We respect your privacy. Data is stored locally and can be exported/deleted.')">Privacy Policy</a> | <a href="#" onclick="showModal('Contact', 'For support, email support@mindcare.com')">Contact</a></p>
+    </footer>
+
+    <!-- Shared modal (used by home.js and other pages) -->
+    <div id="modal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title"></h2>
+            <p id="modal-text"></p>
+            <div id="modal-actions" style="display:none; margin-top:20px; text-align:center;">
+                <button id="modal-confirm-btn" style="background-color:#FF6B6B; margin-right:10px;">Confirm</button>
+                <button id="modal-cancel-btn">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Story Submission Modal -->
+    <div id="story-modal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <span id="close-story-modal" class="close">&times;</span>
+            <h2>Share Your Story</h2>
+            <p style="margin-bottom: 20px; color: #666;">Share your experience to inspire others. Please keep it supportive.</p>
+            
+            <label style="display:block; margin-top:10px; font-weight:600;">Title</label>
+            <input type="text" id="story-title" class="auth-input" placeholder="Give your story a title">
+            
+            <label style="display:block; margin-top:10px; font-weight:600;">Topic</label>
+            <select id="story-tag" class="auth-input">
+                <option value="Anxiety">Anxiety</option>
+                <option value="Depression">Depression</option>
+                <option value="Stress">Stress</option>
+                <option value="Hope">Hope & Recovery</option>
+                <option value="Advice">Advice</option>
+            </select>
+            
+            <label style="display:block; margin-top:10px; font-weight:600;">Your Story</label>
+            <textarea id="story-text" class="auth-input" style="min-height: 100px; resize: vertical;" placeholder="Write here..."></textarea>
+            
+            <div style="margin: 15px 0;">
+                <input type="checkbox" id="story-anon" checked> <label for="story-anon">Post Anonymously</label>
+            </div>
+            
+            <button id="submit-story-btn" class="btn" style="width:100%;">Post Story</button>
+        </div>
+    </div>
+
+    <script src="home.js"></script>
+    <script src="community.js"></script>
+</body>
+</html>
